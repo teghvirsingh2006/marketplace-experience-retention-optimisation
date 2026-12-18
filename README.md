@@ -8,9 +8,11 @@ A retrospective Associate Product Manager case study using the Brazilian E-Comme
 - `sql/olist_analysis.sql`: PostgreSQL schema, import template, and queries for all six modules.
 - `analysis.py`: reproducible pandas analysis and chart generation from the raw CSV tables.
 - `powerbi/PowerBI_build_guide.md`: model relationships, DAX measures, pages, and build steps.
-- `excel/rice_prioritisation.csv`: Excel-ready product prioritisation matrix with explicit assumptions.
+- `excel/rice_prioritisation.xlsx` and `.csv`: product prioritisation matrix with explicit assumptions.
 - `docs/PRD_and_roadmap.md`: product problem, strategy, roadmap, experiments, and metrics.
 - `wireframes/order_tracking.svg`: optional order tracking and proactive delay notification concept; import SVG into Figma.
+
+- `dataset/`: all nine compressed Olist source tables with attribution and license.
 
 ## Tool-to-output map
 
@@ -55,8 +57,7 @@ The output tables are the source for the figures above. `seller_performance.csv`
 
 ## Reproduce
 
-1. Download the eight Olist CSVs listed in `data/source_manifest.csv` from the official [Kaggle dataset](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) or the [classroom mirror](https://github.com/labzinho/dataset-olist). Respect the dataset's CC BY-NC-SA 4.0 terms; use for non-commercial educational/research work and retain attribution/share-alike on redistributed derivatives.
-2. Place extracted files under `data/raw/`, preserving their canonical filenames.
+1. Extract the nine `.csv.gz` source files in `dataset/` into `data/raw/`, preserving filenames. They are the public Olist dataset; retain the included CC BY-NC-SA 4.0 license and attribution for non-commercial educational/research use.
 3. Install Python 3 with `pandas` and `matplotlib`; run `python analysis.py --input data/raw --output data/rebuilt`.
 4. For PostgreSQL, run `sql/olist_analysis.sql` after updating the `\copy` paths in its import section.
 5. Open the CSV outputs in Excel or import them into Power BI following `powerbi/PowerBI_build_guide.md`.
@@ -81,5 +82,6 @@ Source: Olist, *Brazilian E-Commerce Public Dataset by Olist*, published on Kagg
 ## Included dataset
 
 The original nine Olist source tables are included in compressed form under `dataset/` with the source license and attribution. Extract the `.csv.gz` files into `data/raw/` to run `analysis.py`. The dataset is published for non-commercial education/research under CC BY-NC-SA 4.0; see `dataset/LICENSE`.
+
 
 
