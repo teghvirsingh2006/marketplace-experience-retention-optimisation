@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000">
+<rect width="1440" height="1000" fill="#f3f5f7"/>
+<rect x="0" y="0" width="1440" height="78" fill="#17283f"/>
+<text x="60" y="48" fill="#fff" font-family="Arial" font-size="26" font-weight="700">Your order</text><text x="1260" y="46" fill="#dbe5ee" font-family="Arial" font-size="15">Order # 7A42 • Help</text>
+<text x="96" y="142" fill="#17283f" font-family="Arial" font-size="26" font-weight="700">Delivery update</text>
+<rect x="90" y="170" width="1260" height="155" rx="14" fill="#fff" stroke="#d8e0e8"/>
+<circle cx="145" cy="225" r="25" fill="#fff0d5"/><text x="136" y="233" fill="#9e6415" font-family="Arial" font-size="24">!</text>
+<text x="190" y="210" fill="#17283f" font-family="Arial" font-size="20" font-weight="700">Your delivery may arrive later than expected</text>
+<text x="190" y="246" fill="#425469" font-family="Arial" font-size="16">We are checking the updated delivery date with the seller and carrier.</text>
+<text x="190" y="280" fill="#425469" font-family="Arial" font-size="16">New estimate: 22–24 Nov  •  Updated today at 10:42</text>
+<rect x="1125" y="235" width="175" height="48" rx="8" fill="#137b78"/><text x="1158" y="265" fill="#fff" font-family="Arial" font-size="15" font-weight="700">Get help</text>
+<rect x="90" y="355" width="1260" height="245" rx="14" fill="#fff" stroke="#d8e0e8"/>
+<text x="125" y="400" fill="#17283f" font-family="Arial" font-size="19" font-weight="700">Order progress</text>
+<line x1="190" y1="475" x2="1245" y2="475" stroke="#c9d4df" stroke-width="4"/>
+<line x1="190" y1="475" x2="720" y2="475" stroke="#137b78" stroke-width="4"/>
+<circle cx="190" cy="475" r="12" fill="#137b78"/><circle cx="540" cy="475" r="12" fill="#137b78"/><circle cx="895" cy="475" r="12" fill="#e3a640"/><circle cx="1245" cy="475" r="12" fill="#fff" stroke="#aab8c7" stroke-width="3"/>
+<text x="152" y="515" fill="#34485c" font-family="Arial" font-size="15">Order placed</text><text x="493" y="515" fill="#34485c" font-family="Arial" font-size="15">Seller preparing</text><text x="858" y="515" fill="#34485c" font-family="Arial" font-size="15">In transit</text><text x="1203" y="515" fill="#34485c" font-family="Arial" font-size="15">Delivered</text>
+<text x="125" y="565" fill="#68798b" font-family="Arial" font-size="14">Status updates are based on the latest available tracking information.</text>
+<rect x="90" y="630" width="610" height="280" rx="14" fill="#fff" stroke="#d8e0e8"/>
+<text x="125" y="677" fill="#17283f" font-family="Arial" font-size="19" font-weight="700">What happens next</text>
+<text x="125" y="722" fill="#425469" font-family="Arial" font-size="16">• We’ll notify you if the estimate changes again.</text><text x="125" y="760" fill="#425469" font-family="Arial" font-size="16">• You can check this page for the latest status.</text><text x="125" y="798" fill="#425469" font-family="Arial" font-size="16">• Need help? Contact support from this order.</text>
+<rect x="740" y="630" width="610" height="280" rx="14" fill="#fff" stroke="#d8e0e8"/>
+<text x="775" y="677" fill="#17283f" font-family="Arial" font-size="19" font-weight="700">Notification preference</text><text x="775" y="722" fill="#425469" font-family="Arial" font-size="16">Delivery updates by:  SMS  •  Edit</text><text x="775" y="760" fill="#68798b" font-family="Arial" font-size="14">Only send a message when the estimated arrival changes materially.</text>
+<text x="90" y="960" fill="#68798b" font-family="Arial" font-size="13">Concept wireframe • Validate trigger accuracy, consent and accessibility before build</text>
+</svg>
